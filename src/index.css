@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-secondary text-brand-muted font-sans antialiased selection:bg-accent/20;
+    background-image: radial-gradient(#4A674108 1.5px, transparent 1.5px);
+    background-size: 40px 40px;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-display text-brand-charcoal tracking-tight font-medium;
+  }
+
+  p {
+    @apply leading-relaxed;
+  }
+}
+
+/* Custom scrollbar for webkit */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FAF9F6;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D1D5D1;
+  border-radius: 10px;
+  border: 2px solid #FAF9F6;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #AAB3AA;
+}
